@@ -7,7 +7,7 @@ const App = () => {
   const [tareas, setTareas] = useState(['Hacer tarea']);
 
  const eliminar = (indice: number) => {
-  if (window.confirm('Esta seguro que desea eliminar la tarea ?')) {
+  if (window.confirm('seguro que desea eliminar la tarea?')) {
     setTareas(tareas.filter((_, i) => i !== indice));
   }
 };
